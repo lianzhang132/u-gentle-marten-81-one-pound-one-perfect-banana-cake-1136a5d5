@@ -10,7 +10,9 @@ Cream 454 g soft butter with 454 g sugar until pale and fluffy, about 4 minutes.
 
 Variations: (1) brown butter with chopped walnuts folded in; (2) a cinnamon-sugar crumble on top before baking.
 
-Tips: (1) Use black-spotted bananas - underripe ones bake dry. (2) Stop folding as soon as the flour disappears, or the crumb turns tough. (3) Start checking at 50 minutes; five extra minutes dry it out."""
+Tips: (1) Use black-spotted bananas - underripe ones bake dry. (2) Stop folding as soon as the flour disappears, or the crumb turns tough. (3) Start checking at 50 minutes; five extra minutes dry it out.
+
+Serve warm, or cool and wrap: it keeps 3 days, and slices freeze for a month."""
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
